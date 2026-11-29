@@ -1,4 +1,4 @@
-{% set version = "0.6.1" %}
+{% set version = "0.7.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/pkgnet_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/pkgnet/pkgnet_{{ version }}.tar.gz
-  sha256: e017e4876bbc8625957b62f1aaa52a73ef91362a832bb3a7e439ac91b610dd40
+  sha256: 96d47e8179239b00e2b25b7236d9cfbf2f10c1da652bb861691db29ee589ec5e
 
 build:
   number: 0
