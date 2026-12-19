@@ -3,7 +3,7 @@
 
 package:
   name: r-pkgnet
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96d47e8179239b00e2b25b7236d9cfbf2f10c1da652bb861691db29ee589ec5e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
